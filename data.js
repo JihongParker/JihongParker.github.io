@@ -65,10 +65,10 @@ window.PROJECTS = [
 ];
 
 window.PAPERS = [
-  { n: "01", lead: true, file: "Park_instrument_choice.pdf", kr: "항공유 구매자의 스왑, 제로코스트 칼라, 낙아웃 선택", p: "유류할증료로 비용 일부를 운임에 전가하는 항공사가 원유 스왑, 제로코스트 칼라, 낙아웃 콜 가운데 어느 상품을 선택하게 되는지, 어떤 조건에서 순위가 바뀌는지를 실제 가격과 모의실험으로 계산합니다." },
-  { n: "02", lead: true, file: "Park_barrier_hedging.pdf", kr: "원유 낙아웃 콜을 매도한 딜러의 헤지 오차", p: "낙아웃 콜을 매도하고 매일 헤지하는 딜러의 입장에서 헤지가 실패하는 구간을 찾고, 헤지 비용이 매수자가 절감하는 프리미엄을 초과하는지 비교합니다." },
-  { n: "03", lead: true, file: "Park_hedge_accounting.pdf", kr: "IAS 39와 IFRS 9의 연료 칼라 위험회피회계", p: "계약과 가격 경로를 고정한 채 위험회피대상, 가상파생상품의 정의, 유효성 평가 시점 같은 문서화 선택에 따라 평가손실이 자본에 남는 비중이 어떻게 달라지는지 계산합니다. 현금흐름위험회피를 재작성한 국내 항공사 사례를 다룹니다." },
-  { n: "04", lead: true, file: "Park_disclosure.pdf", kr: "의무 파생상품 공시로 복원할 수 있는 헤지 포지션의 범위", p: "국내 연료 구매 기업 11곳의 사업보고서를 항목별로 읽고, 공시된 숫자만으로 칼라의 행사가격과 가격 민감도를 어디까지 좁힐 수 있는지 측정합니다." },
+  { n: "01", lead: true, file: "Park_instrument_choice.pdf", apx: "Park_instrument_choice_internet_appendix.pdf", kr: "항공유 구매자의 스왑, 제로코스트 칼라, 낙아웃 선택", p: "유류할증료로 비용 일부를 운임에 전가하는 항공사가 원유 스왑, 제로코스트 칼라, 낙아웃 콜 가운데 어느 상품을 선택하게 되는지, 어떤 조건에서 순위가 바뀌는지를 실제 가격과 모의실험으로 계산합니다." },
+  { n: "02", lead: true, file: "Park_barrier_hedging.pdf", apx: "Park_barrier_hedging_internet_appendix.pdf", kr: "원유 낙아웃 콜을 매도한 딜러의 헤지 오차", p: "낙아웃 콜을 매도하고 매일 헤지하는 딜러의 입장에서 헤지가 실패하는 구간을 찾고, 헤지 비용이 매수자가 절감하는 프리미엄을 초과하는지 비교합니다." },
+  { n: "03", lead: true, file: "Park_hedge_accounting.pdf", apx: "Park_hedge_accounting_internet_appendix.pdf", kr: "IAS 39와 IFRS 9의 연료 칼라 위험회피회계", p: "계약과 가격 경로를 고정한 채 위험회피대상, 가상파생상품의 정의, 유효성 평가 시점 같은 문서화 선택에 따라 평가손실이 자본에 남는 비중이 어떻게 달라지는지 계산합니다. 현금흐름위험회피를 재작성한 국내 항공사 사례를 다룹니다." },
+  { n: "04", lead: true, file: "Park_disclosure.pdf", apx: "Park_disclosure_internet_appendix.pdf", kr: "의무 파생상품 공시로 복원할 수 있는 헤지 포지션의 범위", p: "국내 연료 구매 기업 11곳의 사업보고서를 항목별로 읽고, 공시된 숫자만으로 칼라의 행사가격과 가격 민감도를 어디까지 좁힐 수 있는지 측정합니다." },
 ];
 
 window.NOTES = [

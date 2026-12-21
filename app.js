@@ -273,19 +273,20 @@ function renderPreview(w, n) {
   const body = $(".body", w.el);
   const pb = (p) => `<button data-n="${p.n}"><span class="pn">${p.n}</span><span>${esc(p.kr)}</span></button>`;
   body.innerHTML = `<div class="side pv-side"><h6>논문</h6>${PAPERS.map(pb).join("")}<hr><a class="side-link" href="${PERSON.ssrn}" target="_blank" rel="noopener">SSRN 저자 페이지</a><a class="side-link" href="https://github.com/JihongParker/wti-fx-hedge-program" target="_blank" rel="noopener">저장소</a><a class="side-link" href="cv.html">읽기 모드</a><a class="side-link" href="cv/jihong-park-cv-ko.pdf" target="_blank" rel="noopener">이력서 PDF</a></div>
-    <div class="pv"><div class="pv-hd"><div><b></b><p></p></div><div class="pv-act"><span class="pv-pg muted"></span><a class="btn" data-open target="_blank" rel="noopener">PDF 내려받기</a></div></div><div class="pv-pages"></div></div>`;
+    <div class="pv"><div class="pv-hd"><div><b></b><p></p></div><div class="pv-act"><span class="pv-pg muted"></span><a class="btn" data-open target="_blank" rel="noopener">PDF 내려받기</a><a class="btn" data-apx target="_blank" rel="noopener">부록 PDF</a></div></div><div class="pv-pages"></div></div>`;
   const hd = $(".pv-hd", body), pages = $(".pv-pages", body), pg = $(".pv-pg", body);
   let cur = null;
   const show = async (num) => {
     const p = PAPERS.find(x => x.n === num) || PAPERS.find(x => x.lead); cur = p;
     for (const b of body.querySelectorAll(".side button")) b.classList.toggle("on", b.dataset.n === p.n);
-    $("b", hd).textContent = p.n + "  " + p.kr; $("p", hd).textContent = p.p; $("[data-open]", hd).href = "papers/" + p.file;
+    $("b", hd).textContent = p.n + "  " + p.kr; $("p", hd).textContent = p.p; $("[data-open]", hd).href = "papers/" + p.file; $("[data-apx]", hd).href = "papers/" + p.apx;
     $(".title", w.el).textContent = p.file + " — 미리보기";
-    const name = p.file.replace(/\.pdf$/, ""), idx = (await pageIndex())[name] || { pages: 1, w: 1000, h: 1414, fmt: "webp" };
+    const all = await pageIndex(), name = p.file.replace(/\.pdf$/, ""), idx = all[name] || { pages: 1, w: 1000, h: 1414, fmt: "webp" };
+    const aname = p.apx ? p.apx.replace(/\.pdf$/, "") : "", aidx = aname ? all[aname] : null;
     if (cur !== p) return;
-    pg.textContent = idx.pages + "쪽"; pages.scrollTop = 0;
-    const url = (k) => `${IMG_BASE}${name}/p${String(k + 1).padStart(3, "0")}.${idx.fmt}`;
-    pages.innerHTML = Array.from({ length: idx.pages }, (_, k) => `<img ${k < 2 ? `src="${url(k)}" fetchpriority="high"` : `data-src="${url(k)}"`} width="${idx.w}" height="${idx.h}" alt="${esc(p.kr)} ${k + 1}쪽" decoding="async">`).join("");
+    pg.textContent = aidx ? `본문 ${idx.pages}쪽 · 부록 ${aidx.pages}쪽` : idx.pages + "쪽"; pages.scrollTop = 0;
+    const imgs = (nm, ix, label, eager) => Array.from({ length: ix.pages }, (_, k) => { const u = `${IMG_BASE}${nm}/p${String(k + 1).padStart(3, "0")}.${ix.fmt}`; return `<img ${k < eager ? `src="${u}" fetchpriority="high"` : `data-src="${u}"`} width="${ix.w}" height="${ix.h}" alt="${esc(p.kr)} ${label}${k + 1}쪽" decoding="async">`; }).join("");
+    pages.innerHTML = imgs(name, idx, "", 2) + (aidx ? `<div class="pv-sep">인터넷 부록</div>` + imgs(aname, aidx, "부록 ", 0) : "");
     /* 나머지 쪽은 순서대로 미리 받아 둔다(동시 3장). 폰은 데이터 절약을 위해 보이는 근처만 */
     const rest = [...pages.querySelectorAll("img[data-src]")];
     if (isMobile()) { const io = new IntersectionObserver((es) => { for (const e of es) if (e.isIntersecting) { e.target.src = e.target.dataset.src; io.unobserve(e.target); } }, { root: pages, rootMargin: "1600px 0px" }); rest.forEach(im => io.observe(im)); return; }

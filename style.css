@@ -239,6 +239,7 @@ a{color:var(--accent);text-decoration:none}
 .pv-pages{flex:1;overflow:auto;background:#525659;padding:14px 0}
 .pv-pages img{display:block;width:min(100%,860px);height:auto;margin:0 auto 14px;box-shadow:0 2px 12px rgba(0,0,0,.45);background:#f3f3f5 url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27200%27 height=%2740%27%3E%3Ctext x=%27100%27 y=%2725%27 font-size=%2713%27 text-anchor=%27middle%27 fill=%27%23999%27 font-family=%27-apple-system,sans-serif%27%3E불러오는 중%3C/text%3E%3C/svg%3E") center 120px no-repeat}
 .pv-act{display:flex;align-items:center;gap:12px;flex:none}
+.pv-sep{width:min(100%,860px);margin:22px auto 14px;padding:10px 0;text-align:center;color:#e8e8ea;font-size:13px;font-weight:600;letter-spacing:.04em;border-top:1px solid rgba(255,255,255,.28);border-bottom:1px solid rgba(255,255,255,.28)}
 /* 데스크 */
 .badge{font-size:11px;font-weight:600;padding:2px 8px;border-radius:99px;background:var(--sel);color:var(--accent);vertical-align:middle;margin-left:6px}
 .desk .ctl{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;font-size:13px;margin:6px 0 10px}
