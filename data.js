@@ -8,7 +8,7 @@ window.ICONS = {
   mail: `<svg viewBox="0 0 64 64"><defs><linearGradient id="ma" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#5ac8fa"/><stop offset="1" stop-color="#0a84ff"/></linearGradient></defs><rect x="4" y="4" width="56" height="56" rx="13" fill="url(#ma)"/><rect x="12" y="18" width="40" height="28" rx="4" fill="#fff"/><path d="M12 22l20 14 20-14" fill="none" stroke="#0a84ff" stroke-width="2.5"/></svg>`,
   settings: `<svg viewBox="0 0 64 64"><rect x="4" y="4" width="56" height="56" rx="13" fill="#8e8e93"/><circle cx="32" cy="32" r="14" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="6 4"/><circle cx="32" cy="32" r="6" fill="#fff"/></svg>`,
   trash: `<svg viewBox="0 0 64 64"><path d="M18 20h28l-3 34a3 3 0 0 1-3 3H24a3 3 0 0 1-3-3z" fill="#d1d1d6"/><path d="M18 20h28l-3 34a3 3 0 0 1-3 3H24a3 3 0 0 1-3-3z" fill="url(#tg)"/><defs><linearGradient id="tg" x1="0" x2="1"><stop offset="0" stop-color="#e5e5ea"/><stop offset=".5" stop-color="#bdbdc2"/><stop offset="1" stop-color="#e5e5ea"/></linearGradient></defs><rect x="14" y="14" width="36" height="5" rx="2" fill="#aeaeb2"/><rect x="26" y="9" width="12" height="5" rx="2" fill="#aeaeb2"/><g stroke="#9a9aa1" stroke-width="2"><path d="M26 26v24M32 26v24M38 26v24"/></g></svg>`,
-  papers: `<svg viewBox="0 0 64 64"><rect x="4" y="4" width="56" height="56" rx="13" fill="#104281"/><path d="M18 14h20l8 8v28H18z" fill="#fff"/><path d="M38 14v8h8" fill="#d6dde8"/><g stroke="#104281" stroke-width="2"><path d="M23 30h16M23 36h16M23 42h10"/></g><text x="47" y="52" font-size="11" fill="#fff" font-family="-apple-system,sans-serif" font-weight="700" text-anchor="middle">6</text></svg>`,
+  papers: `<svg viewBox="0 0 64 64"><rect x="4" y="4" width="56" height="56" rx="13" fill="#104281"/><path d="M18 14h20l8 8v28H18z" fill="#fff"/><path d="M38 14v8h8" fill="#d6dde8"/><g stroke="#104281" stroke-width="2"><path d="M23 30h16M23 36h16M23 42h10"/></g><text x="47" y="52" font-size="11" fill="#fff" font-family="-apple-system,sans-serif" font-weight="700" text-anchor="middle">4</text></svg>`,
   erp: `<svg viewBox="0 0 64 64"><defs><linearGradient id="ea" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#2f9e63"/><stop offset="1" stop-color="#166b43"/></linearGradient></defs><rect x="4" y="4" width="56" height="56" rx="13" fill="url(#ea)"/><g fill="#fff"><rect x="14" y="34" width="8" height="16" rx="1.5"/><rect x="26" y="26" width="8" height="24" rx="1.5"/><rect x="38" y="18" width="8" height="32" rx="1.5"/></g><path d="M14 22c10 2 18-6 34-8" fill="none" stroke="#b7f0cf" stroke-width="3" stroke-linecap="round"/></svg>`,
   obs: `<svg viewBox="0 0 64 64"><defs><radialGradient id="oa" cx=".5" cy=".4"><stop offset="0" stop-color="#2b5f9e"/><stop offset="1" stop-color="#0b1f3a"/></radialGradient></defs><rect x="4" y="4" width="56" height="56" rx="13" fill="url(#oa)"/><circle cx="32" cy="32" r="16" fill="none" stroke="#7fd0ff" stroke-width="2"/><circle cx="32" cy="32" r="8" fill="none" stroke="#7fd0ff" stroke-width="2" opacity=".7"/><circle cx="32" cy="32" r="2.5" fill="#fff"/><path d="M32 8v8M32 48v8M8 32h8M48 32h8" stroke="#7fd0ff" stroke-width="2"/><circle cx="43" cy="21" r="2" fill="#ffd60a"/></svg>`,
   quant: `<svg viewBox="0 0 64 64"><defs><linearGradient id="qa" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#6e4ff6"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient></defs><rect x="4" y="4" width="56" height="56" rx="13" fill="url(#qa)"/><path d="M12 46c6 0 6-24 12-24s6 18 12 18 6-30 12-30" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><text x="46" y="50" font-size="14" fill="#fff" font-family="Georgia,serif" font-style="italic">σ</text></svg>`,
@@ -33,15 +33,15 @@ window.PERSON = {
 /* 위젯 = 바로 여는 것. live 가 있으면 Safari, pdf 는 미리보기, app 은 내장 앱 */
 window.PROJECTS = [
   {
-    id: "papers", name: "헤지 논문 6편", sub: "한 포지션, 네 층", icon: "papers", kind: "연구", app: "preview",
-    one: "한국 정유수입사가 지는 WTI와 원달러 결합 노출 하나를 예산, 트레이딩, 회계, 공시 네 층으로 나눠 푼 연작입니다.",
-    look: ["4편: 코스피 380사 9년치 공시로 공시 의무화가 헤지에 준 효과를 정밀하게 0으로 확정", "1편: 만기를 맞춘 12조각 스트립만으로 연 951억 절감", "5편과 6편: KIKO 사태를 같은 틀로 다시 계산"],
-    links: [["SSRN", "https://ssrn.com/author=12066228"], ["코드와 원고", "https://github.com/JihongParker/wti-fx-hedge-program"]],
+    id: "papers", name: "헤지 논문 4편", sub: "한 포지션, 네 층", icon: "papers", kind: "연구", app: "preview",
+    one: "항공사가 원유 옵션으로 항공유 비용을 헤지하는 문제 하나를 상품 선택, 헤지 운용, 회계, 공시 네 층으로 나누어 계산한 연작입니다.",
+    look: ["1편: 유류할증료가 있는 항공유 구매자에게 스왑, 제로코스트 칼라, 낙아웃 가운데 어느 상품이 맞는지와 순위가 바뀌는 조건", "3편: 같은 칼라의 평가손실이 문서화 선택에 따라 자본과 당기손익으로 나뉘는 범위", "4편: 사업보고서 공시만으로 칼라의 행사가격을 복원할 수 있는 범위"],
+    links: [["SSRN", "https://ssrn.com/author=12066228"], ["저장소", "https://github.com/JihongParker/wti-fx-hedge-program"]],
   },
   {
     id: "erp", name: "HongERP", sub: "ESG 의사결정층 ERP", icon: "erp", kind: "웹앱", live: "https://jihongparker.github.io/hong-erp/?lang=ko",
     one: "ESG 소프트웨어들이 비워 둔 결정 층을 채운 시제품입니다. 노출을 넣으면 얼마나 헤지하고 얼마나 공시할지를 한 번에 계산합니다.",
-    look: ["개요 화면의 인과 흐름: 중대성에서 공시, 예산, 데스크, 회계로", "예산 화면 아래 생존 헤어컷 패널: 낙아웃이 사라질 확률에 따라 장부가 바닐라로 넘어가는 지점", "역할별 권한, 결재 대기열, 감사 추적, 회계연도 마감까지 갖춘 셸"],
+    look: ["개요 화면의 인과 흐름: 중대성에서 공시, 예산, 데스크, 회계로", "예산 화면 아래 생존 헤어컷 패널: 낙아웃이 사라질 확률에 따라 장부가 바닐라로 넘어가는 지점", "역할별 권한, 결재 대기함, 감사 추적, 기말 마감까지 갖춘 셸"],
     links: [["저장소", "https://github.com/JihongParker/hong-erp"]],
   },
   {
@@ -65,12 +65,10 @@ window.PROJECTS = [
 ];
 
 window.PAPERS = [
-  { n: "01", lead: true, file: "Park_hedge_optimization.pdf", kr: "고정 예산 아래 WTI와 원달러 헤지비율 배분", p: "월 예산과 옵션 만기가 어긋나는 문제를 12조각 스트립으로 맞추고, 꼬리 손실 기준으로 다시 최적화했습니다." },
-  { n: "02", lead: true, file: "Park_Quanto.pdf", kr: "콴토 낙아웃의 공분산 인식 델타헤지", p: "WTI와 원달러의 공분산을 델타에 넣은 두 배리어 콴토 헤지입니다. 칼라와 견주어 어디서 갈라지는지 봅니다." },
-  { n: "03", lead: true, file: "Park_CFH.pdf", kr: "IFRS 9 현금흐름위험회피, 통합 지정과 분리 지정", p: "같은 포지션을 두 가지 지정 구조로 회계처리했을 때 손익 변동과 비효과 부분이 어떻게 달라지는지 계산했습니다." },
-  { n: "04", lead: true, file: "Park_ESG_disclosure.pdf", kr: "의무 ESG 공시와 기업 헤지", p: "코스피 380사의 2016년부터 2024년까지 공시로, 지배구조보고서와 환경정보 의무화가 헤지회계 채택과 파생 사용에 준 효과를 쟀습니다." },
-  { n: "05", file: "Park_KIKO_note.pdf", kr: "KIKO 사태를 같은 틀로 다시 읽기", p: "2008년 KIKO를 네 층 틀로 다시 계산했습니다. 배리어는 시장위험을 생존위험으로 바꿉니다." },
-  { n: "06", file: "Park_KIKO_comparison.pdf", kr: "무해한 배리어와 치명적 배리어", p: "같은 조건에서 두 배리어 헤지와 KIKO를 견줬습니다. 소멸 확률은 비슷한데 옵션의 방향과 제도가 갈랐습니다." },
+  { n: "01", lead: true, file: "Park_instrument_choice.pdf", kr: "항공유 구매자의 스왑, 제로코스트 칼라, 낙아웃 선택", p: "유류할증료로 비용 일부를 운임에 전가하는 항공사가 원유 스왑, 제로코스트 칼라, 낙아웃 콜 가운데 어느 상품을 선택하게 되는지, 어떤 조건에서 순위가 바뀌는지를 실제 가격과 모의실험으로 계산합니다." },
+  { n: "02", lead: true, file: "Park_barrier_hedging.pdf", kr: "원유 낙아웃 콜을 매도한 딜러의 헤지 오차", p: "낙아웃 콜을 매도하고 매일 헤지하는 딜러의 입장에서 헤지가 실패하는 구간을 찾고, 헤지 비용이 매수자가 절감하는 프리미엄을 초과하는지 비교합니다." },
+  { n: "03", lead: true, file: "Park_hedge_accounting.pdf", kr: "IAS 39와 IFRS 9의 연료 칼라 위험회피회계", p: "계약과 가격 경로를 고정한 채 위험회피대상, 가상파생상품의 정의, 유효성 평가 시점 같은 문서화 선택에 따라 평가손실이 자본에 남는 비중이 어떻게 달라지는지 계산합니다. 현금흐름위험회피를 재작성한 국내 항공사 사례를 다룹니다." },
+  { n: "04", lead: true, file: "Park_disclosure.pdf", kr: "의무 파생상품 공시로 복원할 수 있는 헤지 포지션의 범위", p: "국내 연료 구매 기업 11곳의 사업보고서를 항목별로 읽고, 공시된 숫자만으로 칼라의 행사가격과 가격 민감도를 어디까지 좁힐 수 있는지 측정합니다." },
 ];
 
 window.NOTES = [
@@ -90,7 +88,7 @@ window.TERMINAL_HELP = `쓸 수 있는 명령
   help            이 목록
   ls              바탕화면 항목
   about           자기소개
-  papers          논문 6편
+  papers          논문 4편
   projects        프로젝트 목록
   contact         연락처
   open <이름>     열기 (erp, obs, quant, desk, papers, notes, mail)
@@ -99,13 +97,15 @@ window.TERMINAL_HELP = `쓸 수 있는 명령
 
 /* 경력 타임라인 (배열은 최신순, 화면은 오래된 것부터) */
 window.TIMELINE = [
+  { from: "2026.10", to: "2026.12", org: "한국회계학회 제6회 대학생 회계경진대회", items: [{ t: "삼정회계법인 회장상, AI 활용 회계분석 세션", b: ["상장사 사업보고서 2,660건의 위험회피회계 공시를 기준서 항목별로 판독하는 도구 설계", "0으로 공시된 금액을 주석의 숫자로 다시 계산해 본선 발표", "팀장, 전국 50여 개 대학 600여 명 참가"] }] },
+  { from: "2026.10", to: "2026.11", org: "산업별 환율·원자재 위험 지표", items: [{ t: "산업통상부 ISTANS 논문경진대회 제출 논문", b: ["60대 산업의 환율·원자재 가격 위험 노출 지수와 헤지 격차 지표 설계", "공공 산업 통계와 코스피 제조업 상장사 569사 공시 결합"] }] },
   { from: "2026.09", to: "진행 중", org: "헤지 관측소", items: [{ t: "코스피 상장사 파생상품 각주 전수 파싱 패널", b: ["수집, 판별, 정규화, 공개 4단계 배치 파이프라인 설계", "정적 패널 사이트 v0 배포 (React, TypeScript)", "OpenDART 수집 코드와 각주 파서를 논문 파이프라인에서 이식"] }] },
   { from: "2026.08", to: "", org: "퀀트 랩", items: [{ t: "계량 모형 44종 인터랙티브 사이트", b: ["시트 발췌 106개와 동적 엔진 44종을 한 화면에 구성", "외부 라이브러리 없이 캔버스 차트와 WebGL 히어로 구현"] }] },
-  { from: "2026.07", to: "2026.08", org: "HongERP", items: [{ t: "ESG 의사결정층 ERP 시제품", b: ["논문 4편의 엔진을 동결해 연산 코어로 사용", "역할별 권한, 결재 대기열, 감사 추적, 회계연도 마감, CI 수치 검증", "4대 회계법인 ESG 솔루션 벤치마크 후 결정 층 설계", "GitHub Pages 배포 (React 19, TypeScript, Vite)"] }] },
+  { from: "2026.07", to: "2026.10", org: "HongERP", items: [{ t: "ESG 의사결정층 ERP 시제품", b: ["논문 4편의 엔진을 동결해 연산 코어로 사용", "역할별 권한, 결재 대기함, 감사 추적, 기말 마감, CI 수치 검증", "4대 회계법인 ESG 솔루션 벤치마크 후 결정 층 설계", "GitHub Pages 배포 (React 19, TypeScript, Vite)"] }] },
   { from: "2026.07", to: "", org: "트레이딩 데스크 (개인)", items: [{ t: "미국 주식 자동 데스크", b: ["전략, 신호, 조정자, 리스크 게이트, 브로커, 장부 구조 설계", "Python, SQLite, launchd 상주, 페이퍼 모드 운용"] }] },
-  { from: "2026", to: "2026.08", org: "WTI·원달러 헤지 연구 프로그램", items: [{ t: "논문 6편 (SSRN, ResearchGate)", b: ["고정 예산 배분, 콴토 낙아웃 델타헤지, IFRS 9 지정 구조, ESG 공시 효과, KIKO 노트 2편", "코스피 380사 2016~2024 OpenDART 패널 구축과 회귀 분석", "Python 엔진과 Excel VBA 감사, LaTeX 원고"] }] },
+  { from: "2026.03", to: "2026.12", org: "유가 헤지 연구 프로그램", items: [{ t: "영문 논문 4편", b: ["항공유 구매자의 상품 선택, 낙아웃 콜의 헤지 오차, 연료 칼라의 위험회피회계, 파생상품 공시의 복원 범위", "거래소 정산가, 장외 거래 보고, 사업보고서 공시로 계약 조건과 가격 자료 구성", "앞선 원고(WTI와 원달러 결합 헤지)는 SSRN 게재", "Python 엔진, LaTeX 원고"] }] },
   { from: "2025.09", to: "2025.12", org: "캠코 함께그리는미래 멘토링", items: [{ t: "복지시설 아동 영어 지도", b: [] }] },
-  { from: "2025.03", to: "현재", org: "UK어학원", items: [{ t: "영어 강사", b: [] }] },
+  { from: "2025.03", to: "2026.08", org: "UK어학원", items: [{ t: "영어 강사", b: [] }] },
   { from: "2024.04", to: "2025.03", org: "한스어학원", items: [{ t: "영어 강사", b: [] }] },
   { from: "2022.10", to: "2024.04", org: "육군", items: [{ t: "병장 만기전역", b: [] }] },
   { from: "2021.03", to: "", org: "부산대학교 경영학과", items: [{ t: "입학, 2027년 8월 졸업 예정", b: [] }] },

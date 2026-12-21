@@ -272,7 +272,7 @@ const pageIndex = () => PAGE_INDEX || (PAGE_INDEX = fetch("pages/index.json").th
 function renderPreview(w, n) {
   const body = $(".body", w.el);
   const pb = (p) => `<button data-n="${p.n}"><span class="pn">${p.n}</span><span>${esc(p.kr)}</span></button>`;
-  body.innerHTML = `<div class="side pv-side"><h6>핵심</h6>${PAPERS.filter(p => p.lead).map(pb).join("")}<h6>후속 노트</h6>${PAPERS.filter(p => !p.lead).map(pb).join("")}<hr><a class="side-link" href="${PERSON.ssrn}" target="_blank" rel="noopener">SSRN 저자 페이지</a><a class="side-link" href="https://github.com/JihongParker/wti-fx-hedge-program" target="_blank" rel="noopener">코드와 원고</a><a class="side-link" href="cv.html">읽기 모드</a><a class="side-link" href="cv/jihong-park-cv-ko.pdf" target="_blank" rel="noopener">이력서 PDF</a></div>
+  body.innerHTML = `<div class="side pv-side"><h6>논문</h6>${PAPERS.map(pb).join("")}<hr><a class="side-link" href="${PERSON.ssrn}" target="_blank" rel="noopener">SSRN 저자 페이지</a><a class="side-link" href="https://github.com/JihongParker/wti-fx-hedge-program" target="_blank" rel="noopener">저장소</a><a class="side-link" href="cv.html">읽기 모드</a><a class="side-link" href="cv/jihong-park-cv-ko.pdf" target="_blank" rel="noopener">이력서 PDF</a></div>
     <div class="pv"><div class="pv-hd"><div><b></b><p></p></div><div class="pv-act"><span class="pv-pg muted"></span><a class="btn" data-open target="_blank" rel="noopener">PDF 내려받기</a></div></div><div class="pv-pages"></div></div>`;
   const hd = $(".pv-hd", body), pages = $(".pv-pages", body), pg = $(".pv-pg", body);
   let cur = null;
@@ -413,7 +413,7 @@ function renderTerminal(w) {
 <span class="d">     ██║██╔══██╗</span>  ----------------
 <span class="d">     ██║██████╔╝</span>  <span class="y">학교</span>    ${esc(PERSON.school)}
 <span class="d">██   ██║██╔═══╝ </span>  <span class="y">졸업</span>    ${esc(PERSON.grad)}
-<span class="d">╚█████╔╝██║     </span>  <span class="y">논문</span>    6편 (SSRN)
+<span class="d">╚█████╔╝██║     </span>  <span class="y">논문</span>    4편
 <span class="d"> ╚════╝ ╚═╝     </span>  <span class="y">웹앱</span>    HongERP · 헤지 관측소 · 퀀트 랩
                   <span class="y">데스크</span>  페이퍼 모드
                   <span class="y">도구</span>    ${PERSON.tools.map(esc).join(" · ")}`),
@@ -465,7 +465,7 @@ function renderAbout(w) {
     <h1 style="margin-bottom:0">${esc(PERSON.name)}</h1><p class="muted">${esc(PERSON.tag)}</p>
     <table>
       <tr><td>학교</td><td>${esc(PERSON.school)} · ${esc(PERSON.grad)}</td></tr>
-      <tr><td>만든 것</td><td>논문 6편 · 웹앱 3개 · 트레이딩 데스크 1개</td></tr>
+      <tr><td>만든 것</td><td>논문 4편 · 웹앱 3개 · 트레이딩 데스크 1개</td></tr>
       <tr><td>도구</td><td>${PERSON.tools.map(esc).join(" · ")}</td></tr>
     </table>
     <div class="btns"><a class="btn pri" href="cv.html">논문과 이력 한 장으로 보기</a><a class="btn" href="cv-en.html">English</a><button class="btn" data-o="mail">연락</button></div></div></div></div>`;
